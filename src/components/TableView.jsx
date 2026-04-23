@@ -9,7 +9,6 @@ const TableView = ({ data, onDelete }) => {
 
       <table className="min-w-full border border-gray-300 rounded-lg overflow-hidden">
 
-        {/* HEADER */}
         <thead className="bg-gray-200 text-sm sm:text-base">
           <tr>
             <th className="p-3 text-left">ID</th>
@@ -21,7 +20,6 @@ const TableView = ({ data, onDelete }) => {
           </tr>
         </thead>
 
-        {/* BODY */}
         <tbody>
           {data.map((user) => (
             <tr
@@ -34,7 +32,6 @@ const TableView = ({ data, onDelete }) => {
               <td className="p-3">{user.company}</td>
               <td className="p-3">{user.age}</td>
 
-              {/* ACTION BUTTONS */}
               <td className="p-3">
                 <div className="flex flex-wrap gap-2 justify-center">
 

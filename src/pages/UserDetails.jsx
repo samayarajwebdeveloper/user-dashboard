@@ -68,7 +68,6 @@ export default function UserDetails() {
             })}
           </p>
 
-          {/* <MapView lat={user.latitude} lng={user.longitude} /> */}
           <div>
             <Button onClick={handleOpen}>View Location</Button>
             <Modal

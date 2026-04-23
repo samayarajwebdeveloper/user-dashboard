@@ -13,10 +13,9 @@ export default function EditUser() {
   const dispatch = useDispatch();
 
   useEffect(() => {
-    getUser(id).then(setForm); // ✅ pre-fill
+    getUser(id).then(setForm); //
   }, []);
 
-  // ✅ SAME VALIDATION AS ADD USER
   const validate = () => {
     let e = {};
 
@@ -69,7 +68,6 @@ export default function EditUser() {
     <>
       <Navbar />
 
-      {/* 🔙 BACK BUTTON */}
       <div className="px-4 mt-4">
         <button
           onClick={() => nav("/users")}
@@ -79,7 +77,6 @@ export default function EditUser() {
         </button>
       </div>
 
-      {/* FORM CONTAINER */}
       <div className="flex justify-center px-4 mt-6">
         <div
           className="
@@ -95,10 +92,8 @@ export default function EditUser() {
             Edit User
           </h2>
 
-          {/* GRID FORM */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
 
-            {/* NAME */}
             <div>
               <label>Name</label>
               <input
@@ -111,7 +106,6 @@ export default function EditUser() {
               <p className="text-red-500 text-sm">{err.name}</p>
             </div>
 
-            {/* EMAIL */}
             <div>
               <label>Email</label>
               <input
@@ -124,7 +118,6 @@ export default function EditUser() {
               <p className="text-red-500 text-sm">{err.email}</p>
             </div>
 
-            {/* AGE */}
             <div>
               <label>Age</label>
               <input
@@ -138,7 +131,6 @@ export default function EditUser() {
               <p className="text-red-500 text-sm">{err.age}</p>
             </div>
 
-            {/* COMPANY */}
             <div>
               <label>Company</label>
               <input
@@ -151,7 +143,6 @@ export default function EditUser() {
               <p className="text-red-500 text-sm">{err.company}</p>
             </div>
 
-            {/* GENDER */}
             <div>
               <label>Gender</label>
               <input
@@ -164,7 +155,6 @@ export default function EditUser() {
               <p className="text-red-500 text-sm">{err.gender}</p>
             </div>
 
-            {/* ADDRESS */}
             <div>
               <label>Address</label>
               <input
@@ -177,7 +167,6 @@ export default function EditUser() {
               <p className="text-red-500 text-sm">{err.address}</p>
             </div>
 
-            {/* LAT */}
             <div>
               <label>Latitude</label>
               <input
@@ -190,7 +179,6 @@ export default function EditUser() {
               <p className="text-red-500 text-sm">{err.latitude}</p>
             </div>
 
-            {/* LNG */}
             <div>
               <label>Longitude</label>
               <input
@@ -203,7 +191,6 @@ export default function EditUser() {
               <p className="text-red-500 text-sm">{err.longitude}</p>
             </div>
 
-            {/* FRUIT */}
             <div>
               <label>Favorite Fruit</label>
               <input
@@ -216,7 +203,6 @@ export default function EditUser() {
               <p className="text-red-500 text-sm">{err.favoriteFruit}</p>
             </div>
 
-            {/* TAGS */}
             <div>
               <label>Tags</label>
               <input
@@ -229,7 +215,6 @@ export default function EditUser() {
               <p className="text-red-500 text-sm">{err.tags}</p>
             </div>
 
-            {/* FRIENDS */}
             <div>
               <label>Friends</label>
               <input
@@ -244,7 +229,6 @@ export default function EditUser() {
 
           </div>
 
-          {/* SUBMIT */}
           <div className="flex justify-center mt-6">
             <button
               onClick={submit}
