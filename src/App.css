@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+
+  box-sizing: border-box;
+}
+.center{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 350px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  padding: 20px;
+  min-height: 200px;
+  border-radius: 20px;
+  background-color: rgb(156, 177, 245);
+}
+
+.input-box{
+  padding: 5px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.login-btn{
+  padding: 5px;
+  width: 100px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.nav-bar{
+  display: flex;
+  justify-content: space-around;
+  background-color: rgb(211, 131, 147);
+  padding: 10px;
+  font-size: 20px;
+  height: 50px;
+
+}
+
+.dash-card{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.users-page{
+  padding: 30px;
+}
+
+.drop-down{
+  padding: 5px;
+  width: 200px;
+  border-radius: 10px;
+}
+
+.card{
+  padding: 8px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  margin-top: 20px;
+  margin-bottom: 20px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 20px;
+}
+
+.user-detail{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+
+.error-color{
+  color: red;
+}
+
+
+/* body{
+  background-image: url("../src/assets/bg-image.jpg");
+  background-repeat: no-repeat;
+  object-fit:fill;
+  background-position:center;
+  background-attachment: fixed;
+} */
+
+/* bg-fixed bg-no-repeat bg-center object-fill md:w-full h-screen bg-fixed bg-no-repeat bg-center object-fill */
